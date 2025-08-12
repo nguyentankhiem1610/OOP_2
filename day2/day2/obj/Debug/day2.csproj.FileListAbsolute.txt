@@ -1,0 +1,7 @@
+C:\Users\Administrator\Downloads\day2\day2\bin\Debug\day2.exe.config
+C:\Users\Administrator\Downloads\day2\day2\bin\Debug\day2.exe
+C:\Users\Administrator\Downloads\day2\day2\bin\Debug\day2.pdb
+C:\Users\Administrator\Downloads\day2\day2\obj\Debug\day2.csproj.AssemblyReference.cache
+C:\Users\Administrator\Downloads\day2\day2\obj\Debug\day2.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Downloads\day2\day2\obj\Debug\day2.exe
+C:\Users\Administrator\Downloads\day2\day2\obj\Debug\day2.pdb
